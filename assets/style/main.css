@@ -1,0 +1,137 @@
+ button{
+            background-color: darkslategray ;
+           color: darkseagreen;
+           border-radius: 26px;
+           font-size: xx-large;
+           cursor: pointer;
+       }
+
+       .navbar{
+           background-color: darkslategray;
+           padding: 15px 30px;
+            border-radius: 36px;
+
+       }
+       .no1{
+           list-style: none;
+           display: flex;
+           justify-content: center;
+           gap: 50px;
+
+       }
+      .nav-link{
+          color: darkseagreen;
+          text-decoration: none;
+          font-size: xx-large;
+          border-radius: 26px;
+          padding: 10px;
+            cursor: pointer;
+      }
+      a:hover {
+                     background-color:greenyellow;
+                     color: green;
+                 }
+       button:hover {
+                     background-color: greenyellow;
+                     color: green;
+                 }
+
+
+       main{
+
+           background-color: greenyellow;
+           padding: 20px;
+           margin: 20px auto;
+           border-radius: 30px;
+           max-width: 1000px;
+       }
+       h1{
+           color: green;
+            text-align: center;
+            font-size: xx-large;
+           text-decoration: underline;
+
+
+       }
+       .hero-image{
+           background-image: url("school-bus-3711352_1280.jpg");
+           background-size: cover;
+           background-position: center;
+           height: 440px;
+           border-radius: 30px;
+       }
+       .hero-text{
+           position: relative;
+           top: 50%;
+            color: green;
+            text-align: center;
+            font-size: xx-large;
+       }
+       .content{
+           border-radius: 20px;
+           background-color: green;
+             padding: 10px;
+           margin-top: 10px;
+       }
+       p{
+           background-color: greenyellow;
+           margin-top: 10px;
+           padding: 10px;
+             border-radius: 20px;
+       }
+       .diff {
+           background-color: darkslategray;
+           text-align: center;
+           border-radius: 20px;
+           padding: 10px;
+
+       }
+       .map{
+           text-align: center;
+           border-radius: 20px;
+             margin-top: 10px;
+            background-color:green ;
+
+       }
+       iframe{
+            border-radius: 30px;
+             margin-top: 10px;
+           width: 100%;
+       }
+       .mine{
+             list-style: none;
+           display: flex;
+
+
+       }
+       .about-us{
+           background-color: darkslategray;
+           padding: 10px;
+           border-radius: 30px;
+
+       }
+       .olive{
+           color: olivedrab;
+       }
+       .small-list{
+            list-style: none;
+           display: flex;
+           justify-content: center;
+           gap: 50px;
+            font-size: xx-large;
+           background-color: greenyellow;
+           border-radius: 30px;
+            color: olivedrab;
+       }
+       .waaaa{
+           text-align: center;
+           font-size: xx-large;
+           border-radius: 30px;
+           background-color: greenyellow;
+            color: olivedrab;
+       }
+       .grand{
+           background-color: darkslategray;
+           border-radius: 30px;
+           padding: 10px;
+       }
